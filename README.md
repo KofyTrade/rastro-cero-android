@@ -1,11 +1,11 @@
 # Rastro Cero para Android
 
-Aplicación local de privacidad para descubrir rastros públicos de tus datos y preparar solicitudes de eliminación. Esta es la versión **Android 1.1.0**.
+Aplicación local de privacidad para descubrir rastros públicos de tus datos y preparar solicitudes de eliminación. Esta es la versión **Android 1.1.1**.
 
 ## Descargar e instalar
 
 1. Abre la [última release](../../releases/latest).
-2. Descarga **RastroCero-Android-1.1.0.apk**.
+2. Descarga **RastroCero-Android-1.1.1.apk**.
 3. Ábrelo en el móvil y, si Android lo pide, permite instalar apps desconocidas desde el navegador o gestor de archivos.
 4. Instala encima de la versión anterior: tus datos locales se conservan.
 
@@ -23,6 +23,8 @@ Al abrir la app aparece un solo formulario:
 Pulsa **Guardar y buscar gratis**. La app guarda todo en el móvil y busca lo que se puede ver gratis en Internet. No hay que configurar claves ni un asistente de fuentes de pago.
 
 En Android la navegación queda reducida a **Buscar gratis**, **Hallazgos**, **Eliminación** y **Ajustes**.
+
+> **Novedad 1.1.1:** si el perfil venía de una versión anterior con Brave o SerpApi seleccionados sin clave, la app vuelve automáticamente a Bing y evita el aviso que pedía una clave de Brave.
 
 ## Qué se puede buscar gratis y qué no
 
@@ -43,6 +45,7 @@ En Android la navegación queda reducida a **Buscar gratis**, **Hallazgos**, **E
 
 - APK firmado para instalación directa fuera de Google Play, con una clave de depuración de Android para uso personal.
 - Al ser una instalación directa, Android puede mostrar un aviso de seguridad; elige continuar solo si confías en el archivo.
-- **SHA-256:** `35e0bac3ef585cffeab3c4bdbba5bbf70ecde172fb4dde95546fc50da76a9a08`
+- **SHA-256:** `3be626ace81b9fbc87720425224eb2ce7972619f2c7d15f6eba80fe669f99323`
 
 Rastro Cero no está afiliada a Incogni, DeepSeek, Microsoft, Google, Brave, SerpApi ni Have Been Pwned.
+

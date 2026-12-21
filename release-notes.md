@@ -1,13 +1,11 @@
-## Rastro Cero para Android 1.1.0
+## Rastro Cero para Android 1.1.1
 
-**Interfaz simplificada y todo gratis**
+**Corrección del error que pedía una clave de Brave Search**
 
-- Nueva pantalla única **Buscar tu rastro**: nombre, correo, teléfono y foto en un mismo formulario y un botón **Guardar y buscar gratis**.
-- En Android desaparece el asistente con fuentes de pago y las claves. La navegación queda en **Buscar gratis**, **Hallazgos**, **Eliminación** y **Ajustes**.
-- Nuevo apartado **Cuentas y suscripciones antiguas** con accesos a búsquedas preparadas en Gmail, Yandex Mail, Mail.ru y Outlook. No lee tu correo ni pide contraseña.
-- Se mantiene el botón **Buscar en Yandex** para teléfonos y la búsqueda asistida de fotos mediante la hoja de compartir de Android.
-- Los ajustes de Android solo muestran la gestión de datos y copias de seguridad.
+- Si el perfil venía de una versión anterior con **Brave Search** o **SerpApi** seleccionados sin clave, la pantalla simple ahora vuelve automáticamente a **Bing**.
+- «Guardar y buscar gratis» vuelve a funcionar sin pedir claves ni mostrar ajustes de pago.
+- Se mantiene todo lo de 1.1.0: pantalla única con nombre, correo, teléfono y foto, navegación reducida y búsqueda de suscripciones antiguas en el correo.
 
-Límite importante: registrarse en un sitio no publica el teléfono ni el correo en Internet. Las cuentas privadas no aparecen en buscadores; esta app busca lo que sí es público y gratis.
+Instala encima de la versión anterior; tus datos locales se conservan.
 
-**SHA-256:** `35e0bac3ef585cffeab3c4bdbba5bbf70ecde172fb4dde95546fc50da76a9a08`
+**SHA-256:** `3be626ace81b9fbc87720425224eb2ce7972619f2c7d15f6eba80fe669f99323`
