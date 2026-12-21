@@ -1,12 +1,13 @@
-## Rastro Cero para Android 1.0.1
+## Rastro Cero para Android 1.1.0
 
-**Corrección de búsquedas por teléfono**
+**Interfaz simplificada y todo gratis**
 
-- Bing RSS no es fiable con números: devolvía páginas genéricas y el filtro las descartaba. Ahora, con Bing, los teléfonos se omiten en la búsqueda automática y se muestra un aviso claro.
-- En Búsquedas aparece un botón **Buscar en Yandex** para cada teléfono seleccionado. La consulta usa los diez dígitos rusos sin prefijo, sin comillas (cubre +7 y 8), y los resultados se registran con **Añadir hallazgo**.
-- Si se busca un nombre junto a un teléfono con Bing, se busca el nombre y se indica que el teléfono se omitió.
-- Se mantiene la búsqueda automática de teléfonos con Brave o SerpApi si tienes una clave.
+- Nueva pantalla única **Buscar tu rastro**: nombre, correo, teléfono y foto en un mismo formulario y un botón **Guardar y buscar gratis**.
+- En Android desaparece el asistente con fuentes de pago y las claves. La navegación queda en **Buscar gratis**, **Hallazgos**, **Eliminación** y **Ajustes**.
+- Nuevo apartado **Cuentas y suscripciones antiguas** con accesos a búsquedas preparadas en Gmail, Yandex Mail, Mail.ru y Outlook. No lee tu correo ni pide contraseña.
+- Se mantiene el botón **Buscar en Yandex** para teléfonos y la búsqueda asistida de fotos mediante la hoja de compartir de Android.
+- Los ajustes de Android solo muestran la gestión de datos y copias de seguridad.
 
-Instala encima de la versión anterior: tus datos locales se conservan.
+Límite importante: registrarse en un sitio no publica el teléfono ni el correo en Internet. Las cuentas privadas no aparecen en buscadores; esta app busca lo que sí es público y gratis.
 
-**SHA-256:** `0ff02cdc419af81bd15ba3d6af5ed8b6052302785bbd0e3e28307abb4451e7b2`
+**SHA-256:** `35e0bac3ef585cffeab3c4bdbba5bbf70ecde172fb4dde95546fc50da76a9a08`

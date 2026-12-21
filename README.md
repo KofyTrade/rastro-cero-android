@@ -1,41 +1,48 @@
 # Rastro Cero para Android
 
-Aplicación local de privacidad para descubrir exposiciones públicas de tus datos personales y preparar solicitudes de eliminación. Esta es la versión **Android 1.0.1**.
+Aplicación local de privacidad para descubrir rastros públicos de tus datos y preparar solicitudes de eliminación. Esta es la versión **Android 1.1.0**.
 
 ## Descargar e instalar
 
 1. Abre la [última release](../../releases/latest).
-2. Descarga **RastroCero-Android-1.0.1.apk**.
+2. Descarga **RastroCero-Android-1.1.0.apk**.
 3. Ábrelo en el móvil y, si Android lo pide, permite instalar apps desconocidas desde el navegador o gestor de archivos.
-4. Instala encima de la versión anterior. Android conserva tus datos locales. Después, abre Rastro Cero.
+4. Instala encima de la versión anterior: tus datos locales se conservan.
 
-Requiere **Android 10 o superior**. El APK ocupa unos 0,45 MB.
+Requiere **Android 10 o superior**. El APK ocupa unos 0,44 MB y es gratis; no tiene compras ni funciones bloqueadas.
 
-## Novedades de la 1.0.1
+## Pantalla única: Buscar tu rastro
 
-- **Teléfonos:** se corrige la búsqueda. Bing RSS devolvía páginas genéricas para los números y el filtro las descartaba. Con Bing, los teléfonos se omiten en la búsqueda automática y se avisa en la pantalla; la búsqueda manual de teléfonos se hace en **Yandex**, con un botón destacado en Búsquedas.
-- La consulta manual de un teléfono ruso usa los **diez dígitos sin prefijo** (por ejemplo, 9161234567), para encontrar tanto páginas que muestran «+7» como «8».
-- Si la búsqueda incluye nombre y teléfono, Bing busca el nombre y omite el teléfono, indicándolo en el resultado.
-- Con **Brave** o **SerpApi** y una clave propia la búsqueda automática de teléfonos sigue disponible.
+Al abrir la app aparece un solo formulario:
 
-## Características
+- **Nombre**
+- **Correo**
+- **Teléfono**
+- **Tu foto**
 
-- Búsqueda web con **Bing** sin clave, región **Rusia** por defecto y filtro de resultados no relacionados.
-- Búsqueda manual en Google, Bing, DuckDuckGo y **Yandex**, y directorio de 26 servicios.
-- Fotos con búsqueda inversa asistida mediante la hoja de compartir de Android.
-- Hallazgos, prioridades, solicitudes de eliminación y seguimiento.
-- DeepSeek, Have I Been Pwned, Brave y SerpApi son opcionales y usan tus propias claves.
-- Datos guardados dentro de la aplicación, sin cuentas ni sincronización. Las claves de API se cifran con **Android Keystore**. La app solo solicita el permiso de Internet.
-- Exportación e importación de copia de seguridad JSON (sin claves). Las exportaciones se guardan en **Descargas/Rastro Cero**.
+Pulsa **Guardar y buscar gratis**. La app guarda todo en el móvil y busca lo que se puede ver gratis en Internet. No hay que configurar claves ni un asistente de fuentes de pago.
 
-## ¿Por qué no hay búsqueda automática de teléfonos?
+En Android la navegación queda reducida a **Buscar gratis**, **Hallazgos**, **Eliminación** y **Ajustes**.
 
-El RSS gratuito de Bing no interpreta bien los números: devuelve páginas sin relación que el filtro descarta para evitar falsos positivos. Yandex es mucho mejor para números rusos, pero bloquea las consultas automatizadas con captcha. Por eso la app te ofrece **Buscar en Yandex** en la búsqueda manual; los resultados que encuentres se registran con **Añadir hallazgo**. No es que no exista información: es una limitación de la fuente gratuita.
+## Qué se puede buscar gratis y qué no
+
+- **Nombre y correo:** búsqueda web con Bing. Algunos resultados pueden ser pocos porque Bing gratuito indexa solo una parte de la web.
+- **Teléfono:** Bing RSS no interpreta bien los números. Tras guardar, pulsa **Buscar en Yandex · recomendado**. Se abre Yandex con los diez dígitos rusos sin prefijo (por ejemplo, 9161234567), sin comillas, para intentar cubrir tanto «+7» como «8». Revisa los resultados y regístralos en Hallazgos.
+- **Foto:** se guarda una copia reducida y, al pulsar **Buscar mi foto**, se abre la hoja de compartir de Android para elegir Google Lens, Yandex, TinEye u otra app.
+- **Cuentas y suscripciones antiguas:** la web no permite listar cuentas privadas. La app ofrece botones para abrir búsquedas en Gmail, Yandex Mail, Mail.ru y Outlook con términos como «подтверждение регистрации», «добро пожаловать», «отписаться» o «unsubscribe». Rastro Cero no lee tu correo ni pide contraseñas.
+- **No es una búsqueda de toda Internet:** millones de registros están en bases de datos privadas y no son visibles para ningún buscador web. La app no accede a bases filtradas ni a la dark web.
+
+## Privacidad
+
+- Los datos se guardan dentro de la aplicación en el móvil, sin cuentas ni sincronización.
+- La app solo solicita el permiso de **Internet**.
+- Las copias de seguridad JSON no incluyen claves. En Android se exportan e importan desde **Ajustes → Tus datos**.
+- La versión Android no muestra fuentes opcionales con clave; todo lo que aparece en su interfaz es gratuito.
 
 ## Notas
 
 - APK firmado para instalación directa fuera de Google Play, con una clave de depuración de Android para uso personal.
 - Al ser una instalación directa, Android puede mostrar un aviso de seguridad; elige continuar solo si confías en el archivo.
-- **SHA-256:** `0ff02cdc419af81bd15ba3d6af5ed8b6052302785bbd0e3e28307abb4451e7b2`
+- **SHA-256:** `35e0bac3ef585cffeab3c4bdbba5bbf70ecde172fb4dde95546fc50da76a9a08`
 
 Rastro Cero no está afiliada a Incogni, DeepSeek, Microsoft, Google, Brave, SerpApi ni Have Been Pwned.
